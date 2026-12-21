@@ -1,348 +1,416 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DRIDI MOHAMED - Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Dridi | Business Intelligence &amp; Full-Stack Development</title>
+  <meta name="description" content="Explore Mohamed Dridi’s work in customer analytics, machine learning, Power BI, and web and mobile development. Based in Bizerte, Tunisia.">
+  <meta name="theme-color" content="#080f1f">
+  <link rel="canonical" href="https://midooos.github.io/med.github.io/">
+  <meta property="og:title" content="Mohamed Dridi | Portfolio">
+  <meta property="og:description" content="Business Intelligence student and full-stack developer in Bizerte, Tunisia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://midooos.github.io/med.github.io/">
+  <meta property="og:image" content="https://midooos.github.io/med.github.io/assets/mohamed-dridi.webp">
+  <meta property="og:image:alt" content="Mohamed Dridi in a black blazer">
+  <link rel="icon" href="assets/md.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/manrope.woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/dm-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261221">
+  <script defer src="portfolio.js?v=20261221"></script>
 </head>
-<body>
-    <header>
-        <div class="container header-container">
-            <a href="#" class="logo">DRIDI <span>MOHAMED</span></a>
-            
-            <nav class="desktop-menu">
-                <ul>
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-upRight" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V4M5 11l7-7 7 7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v12M7 10l5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.45 11.45 0 0 0-3.62 22.3c.57.1.78-.24.78-.55v-2.13c-3.18.7-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.73-1.53-2.54-.29-5.22-1.27-5.22-5.66 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.15 1.17a10.8 10.8 0 0 1 5.73 0c2.19-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.74.11 3.03.74.8 1.18 1.83 1.18 3.08 0 4.4-2.68 5.36-5.23 5.65.41.35.78 1.05.78 2.12v3.14c0 .31.21.66.79.55A11.45 11.45 0 0 0 12 .8Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18c.83 0 1.5.67 1.5 1.5v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3c0-.83.67-1.5 1.5-1.5Zm1.7 8v9.8h3.1V9.5Zm1.55-5.1a1.81 1.81 0 1 0 0 3.62 1.81 1.81 0 0 0 0-3.62Zm4 5.1v9.8h3.1v-4.85c0-1.29.25-2.55 1.85-2.55 1.59 0 1.61 1.49 1.61 2.64v4.76h3.07v-5.37c0-2.65-.57-4.68-3.66-4.68-1.48 0-2.49.81-2.9 1.58h-.05V9.5Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20v-7M12 20V4M20 20V9" stroke-width="3.8"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 15l3 3 5-5"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="wrap header-row">
+      <a class="mark" href="#home" aria-label="Mohamed Dridi, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 40" width="66" height="36" aria-hidden="true"><path fill="#fff" d="M1 36V4h8.8L20 20 30.2 4H39v32h-8.6V17.8L20 33 9.6 17.8V36Z"/><path fill="#438aff" d="M43 4h11C65 4 72 10.2 72 20S65 36 54 36H43v-8h11c5.8 0 9.1-2.7 9.1-8S59.8 12 54 12H43Z"/></svg></a>
+      <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education" class="mobile-only">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#volunteering" class="mobile-only">Volunteering</a>
+      </nav>
+      <a class="talk" href="#contact">Get in touch <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <canvas aria-hidden="true" id="wave"></canvas>
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <p class="location"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-pin"/></svg> Bizerte, Tunisia</p>
+          <h1 id="name">Mohamed <span>Dridi<span class="dot">.</span></span></h1>
+          <p class="role">Business Intelligence Student<br><span>&amp; Full-Stack Developer</span></p>
+          <div class="actions">
+            <a class="button primary" href="#projects">View projects <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-down"/></svg></a>
+            <a class="button cv" href="assets/Mohamed-Dridi-CV.pdf" download><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-download"/></svg>Download CV</a>
+          </div>
         </div>
-    </header>
-
-    <section class="hero" id="home">
-        <div class="container hero-content">
-            <h1>DRIDI MOHAMED</h1>
-            <h2>Business Intelligence Student</h2>
-            <p>Motivated student with a strong interest in data analysis and strategic decision making. Serious, curious and passionate about technology, I want to develop my skills in Data Analytics in a stimulating professional environment.</p>
-            <a href="#contact" class="btn">Contact Me</a>
+        <div class="portrait">
+          <div class="orbit" aria-hidden="true"><i></i><i></i></div>
+          <div class="photo"><img src="assets/mohamed-dridi.webp" width="1024" height="1365" alt="Mohamed Dridi in a black blazer" fetchpriority="high"></div>
+          <span class="tile bars"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chart"/></svg></span>
+          <span class="tile brackets"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-code"/></svg></span>
         </div>
+        <div class="hero-base">
+          <div class="social"><a href="https://github.com/midooos" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>GitHub</a><a href="https://www.linkedin.com/in/mohamed-dridi-a9a02b323/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-linkedin"/></svg>LinkedIn</a><a href="mailto:mdridi829@gmail.com"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-mail"/></svg>Email</a></div>
+          <a class="scroll" href="#projects">Scroll to explore <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-down"/></svg></a>
+        </div>
+      </div>
     </section>
 
-    <section id="about">
-        <div class="container">
-            <div class="section-title">
-                <h2>About Me</h2>
-                <p>Get to know more about my background, skills and personality</p>
-            </div>
-            
-            <div class="about-content">
-                <div class="profile-img-container">
-                    <img src="me.jpg" alt="DRIDI MOHAMED" class="profile-img">
-                </div>
-
-                <div class="about-text">
-                    <h3>Business Intelligence Student</h3>
-                    <p>I'm a motivated student born on December 14, 2005, currently pursuing a degree in Business Intelligence at the Institut Supérieur de Gestion de Bizerte. I have a strong interest in data analysis and strategic decision making.</p>
-                    <p>I'm serious, curious and passionate about technology. I aim to develop my skills in Data Analytics within a stimulating professional environment.</p>
-                    
-                    <div class="info-list">
-                        <div class="info-item">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span><strong>Date of Birth:</strong> December 14, 2005</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-phone"></i>
-                            <span><strong>Phone:</strong> +216 42139558</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-envelope"></i>
-                            <span><strong>Email:</strong> mdridi829@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span><strong>Address:</strong> Khetmine, El Alia 7081</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="wrap section" id="projects" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Portfolio</p>
+          <h2 id="work-title">Selected projects<span class="dot">.</span></h2>
         </div>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button aria-pressed="true">All</button>
+          <button aria-pressed="false">Data</button>
+          <button aria-pressed="false">Web</button>
+          <button aria-pressed="false">Mobile</button>
+        </div>
+        <p class="sr" role="status" id="count"></p>
+      </div>
+      <div class="projects">
+        <details class="project feature" data-category="Data">
+          <summary>
+            <div class="visual v0" aria-hidden="true"><svg class="plot" viewBox="0 0 500 264" aria-hidden="true">
+                <text x="32" y="44" fill="#fff" font-size="22" font-weight="700">Churn predictors</text>
+                <text x="32" y="68" fill="#a9c6f7" font-size="14">Random forest · Relative feature importance</text>
+                <path d="M185 92v142m70-142v142m70-142v142m70-142v142m70-142v142" stroke="#658bc9" stroke-opacity=".27"/>
+                <text x="32" y="105" font-size="14" fill="#e4edff">Recharge · Mar</text><rect x="185" y="94" rx="4" width="280.0" height="13" fill="#6aebed"/>
+                <text x="32" y="129" font-size="14" fill="#e4edff">Calls · Mar</text><rect x="185" y="118" rx="4" width="213.9" height="13" fill="#60c5ff"/>
+                <text x="32" y="153" font-size="14" fill="#e4edff">Recharge · Jan–Mar</text><rect x="185" y="142" rx="4" width="206.1" height="13" fill="#5da6ff"/>
+                <text x="32" y="177" font-size="14" fill="#e4edff">Call time · Mar</text><rect x="185" y="166" rx="4" width="190.4" height="13" fill="#508efd"/>
+                <text x="32" y="201" font-size="14" fill="#e4edff">Call time · Jan–Mar</text><rect x="185" y="190" rx="4" width="173.0" height="13" fill="#4b80ff"/>
+                <text x="32" y="225" font-size="14" fill="#e4edff">Calls · Jan–Mar</text><rect x="185" y="214" rx="4" width="167.8" height="13" fill="#426afa"/>
+              </svg></div>
+            <span class="title-wrap">
+              <span class="project-name">Telecom Customer Churn Analytics</span>
+              <span class="stack">Python · Power BI · dbt · KNIME</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Academic team project</p>
+            <h3>Telecom Customer Churn Analytics</h3>
+            <p class="lead">Which changes in monthly account activity can help predict when a customer will leave?</p>
+            <div class="screens"><img loading="lazy" decoding="async" src="assets/importance.webp" alt="Random forest feature importance in the academic project. March recharge amount ranks first, followed by March call count."></div>
+            <p>Our team built a Python pipeline to turn monthly activity into an account history. We used dbt to transform the data, KNIME to explore the modeling workflow, and Power BI to compare churn patterns.</p>
+            <p>We tested several classifiers. In the random forest model, March recharge spending ranked above call count as a predictor of churn. The chart shows which signals the model relied on. It can’t tell us why a customer left.</p>
+            <ul class="tags"><li>Python</li><li>Power BI</li><li>dbt</li><li>KNIME</li></ul>
+            <a href="https://github.com/midooos/telecom" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>View on GitHub <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+          </div>
+        </details>
+        <details class="project feature" data-category="Web">
+          <summary>
+            <div class="visual v1" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/isport.webp" alt=""></div>
+            <span class="title-wrap">
+              <span class="project-name">iSport</span>
+              <span class="stack">React · Spring Boot · PostgreSQL</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Sports events platform</p>
+            <h3>iSport</h3>
+            <p class="lead">Find a local game, sign up for the event, and message the people playing.</p>
+            <div class="screens"><img loading="lazy" decoding="async" src="assets/isport.webp" alt="The iSport landing page in French, inviting visitors to find and join nearby sports events."></div>
+            <p>Players can browse upcoming events by sport and register for a session. Messaging keeps the conversation about where and when to meet in the same app.</p>
+            <p>I worked across the React interface and the Java backend. Spring Boot handles event registration and messaging, with PostgreSQL storing events, participants, and their relationships.</p>
+            <ul class="tags"><li>React</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+            <a href="https://github.com/midooos/iSport" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>View on GitHub <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+          </div>
+        </details>
+        <details class="project feature" data-category="Mobile">
+          <summary>
+            <div class="visual v2" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/yalmigo-rooms.webp" alt=""><img loading="lazy" decoding="async" src="assets/yalmigo-chat.webp" alt=""></div>
+            <span class="title-wrap">
+              <span class="project-name">Yalmigo</span>
+              <span class="stack">Flutter · Dart</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Chat prototype</p>
+            <h3>Yalmigo</h3>
+            <p class="lead">Join a themed room, talk at a smaller table, or ask someone to chat privately.</p>
+            <div class="screens pair"><img loading="lazy" decoding="async" src="assets/yalmigo-rooms.webp" alt="Yalmigo’s room browser with themed conversations."><img loading="lazy" decoding="async" src="assets/yalmigo-chat.webp" alt="The Moonlight Café demo chat with an opening question and example replies."></div>
+            <p>I designed the prototype around a choice of audience. A room is open to a group, a table is for a smaller conversation, and a private chat starts only after the other person accepts.</p>
+            <p>I built the room browser and conversation screens in Flutter and Dart, with support for Arabic, French, and English. The previews use example conversations.</p>
+            <ul class="tags"><li>Flutter</li><li>Dart</li></ul>
+
+          </div>
+        </details>
+        <details class="project feature" data-category="Mobile">
+          <summary>
+            <div class="visual v3" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/aura.webp" alt=""><img loading="lazy" decoding="async" src="assets/analytics.webp" alt=""></div>
+            <span class="title-wrap">
+              <span class="project-name">AuraFlow</span>
+              <span class="stack">Expo · React Native · TypeScript</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Productivity prototype</p>
+            <h3>AuraFlow</h3>
+            <p class="lead">Plan daily tasks and habits, then review progress across the week.</p>
+            <div class="screens pair"><img loading="lazy" decoding="async" src="assets/aura.webp" alt="AuraFlow’s home screen with a task list and weekly activity."><img loading="lazy" decoding="async" src="assets/analytics.webp" alt="The demo analytics screen with a weekly chart and task completion summary."></div>
+            <p>I built a mobile planner that puts today’s tasks alongside recurring habits. The assistant helps with planning, and a weekly chart shows how activity changes from day to day.</p>
+            <p>The app uses React Native with Expo and TypeScript. Supabase handles synchronization across devices. These screens show the local demo.</p>
+            <ul class="tags"><li>Expo</li><li>React Native</li><li>TypeScript</li></ul>
+
+          </div>
+        </details>
+        <details class="project row" data-category="Data">
+          <summary>
+            <span class="project-icon"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chart"/></svg></span>
+            <span class="title-wrap">
+              <span class="project-name">Insurance Data Analysis and Risk Modeling</span>
+              <span class="stack">Python · pandas · scikit-learn</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Academic project · 2025</p>
+            <h3>Insurance Data Analysis and Risk Modeling</h3>
+            <p class="lead">Estimate the probability of an insurance claim and explore how risk varies across groups.</p>
+
+            <p>I prepared insurance data with pandas and used scikit-learn to estimate claim probabilities. I then visualized how those estimates varied across risk factors.</p>
+            <p>The analysis focused on a practical pricing question. Which groups have different claim probabilities, and where would it be useful to investigate premium assumptions more closely?</p>
+            <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li></ul>
+
+          </div>
+        </details>
+        <details class="project row" data-category="Web">
+          <summary>
+            <span class="project-icon"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"/></svg></span>
+            <span class="title-wrap">
+              <span class="project-name">RDVPro</span>
+              <span class="stack">React · Flask · SQLAlchemy</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Academic project</p>
+            <h3>RDVPro</h3>
+            <p class="lead">Book appointments, check the calendar, and follow scheduling updates.</p>
+
+            <p>I built a calendar-based booking flow that lets users pick a time and see their appointment in context. Notifications keep them informed about booking changes.</p>
+            <p>The React calendar reads appointment data from a Flask API. SQLAlchemy maps the appointment records used by both the booking form and the calendar.</p>
+            <ul class="tags"><li>React</li><li>Flask</li><li>SQLAlchemy</li></ul>
+            <a href="https://github.com/midooos/rdvpro" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>View on GitHub <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+          </div>
+        </details>
+        <details class="project row" data-category="Mobile">
+          <summary>
+            <span class="project-icon"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg></span>
+            <span class="title-wrap">
+              <span class="project-name">Mobile Contact Manager</span>
+              <span class="stack">Flutter · FastAPI · SQLite</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">Mon Répertoire</p>
+            <h3>Mobile Contact Manager</h3>
+            <p class="lead">Create, find, and update contacts from a mobile address book.</p>
+
+            <p>Mon Répertoire brings the contact list and editing form together in a Flutter app. Users can open an existing contact, update its details, or remove it.</p>
+            <p>I used FastAPI to handle contact requests and SQLite for storage. This keeps the mobile interface separate from the code that reads and writes the records.</p>
+            <ul class="tags"><li>Flutter</li><li>FastAPI</li><li>SQLite</li></ul>
+            <a href="https://github.com/midooos/contact" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>View on GitHub <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+          </div>
+        </details>
+        <details class="project row" data-category="Web">
+          <summary>
+            <span class="project-icon"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shop"/></svg></span>
+            <span class="title-wrap">
+              <span class="project-name">Souktify</span>
+              <span class="stack">PHP · PostgreSQL</span>
+            </span>
+            <span class="round"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></span>
+          </summary>
+          <div class="case">
+            <p class="kicker">E-commerce website</p>
+            <h3>Souktify</h3>
+            <p class="lead">Browse products, manage a cart, and look up previous orders.</p>
+
+            <p>I built a storefront with a product catalog, cart, and order history. The administration area lets a shop manager maintain the products shoppers see.</p>
+            <p>PHP handles the storefront and administration pages. PostgreSQL links product records with orders so customers can revisit past purchases.</p>
+            <ul class="tags"><li>PHP</li><li>PostgreSQL</li></ul>
+            <a href="https://github.com/midooos/Souktify" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>View on GitHub <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+          </div>
+        </details>
+      </div>
     </section>
 
-    <section id="education">
-        <div class="container">
-            <div class="section-title">
-                <h2>Education</h2>
-                <p>My academic background and qualifications</p>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Licence in Business Intelligence</h3>
-                        <span class="date">2024 - 2027</span>
-                        <p>Institut Supérieur de Gestion de Bizerte</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Baccalaureate in Mathematics</h3>
-                        <span class="date">2023 - 2024</span>
-                        <p>Lycée El Alia, Bizerte</p>
-                    </div>
-                </div>
-            </div>
+    <div class="paper">
+      <section id="about" class="wrap section split about" aria-labelledby="about-title">
+        <div>
+          <p class="kicker">About me</p>
+          <h2 id="about-title">Hi, I’m Mohamed<span class="dot">.</span></h2>
         </div>
+        <div class="bio">
+          <p class="lead">I study Business Intelligence at ISG Bizerte in Tunisia. I’m especially interested in how people use a service and what changes before they leave.</p>
+          <p>That question led me to customer analytics. I use Python to study patterns in account activity and Power BI to make those patterns easier to explore. I also enjoy building the software behind everyday tasks, from booking an appointment to joining a local game.</p>
+          <p>I speak Arabic natively and Italian fluently. I also speak French and English at an intermediate level.</p>
+        </div>
+      </section>
+      <section class="wrap split ruled" id="experience" aria-labelledby="exp-title">
+        <h2 id="exp-title">Experience<span class="dot">.</span></h2>
+        <div class="timeline">
+          <article>
+            <p class="when">2026 &nbsp; / &nbsp; Tunisia</p>
+            <h3>Customer Analytics Intern</h3>
+            <p class="place">Telecommunications sector</p>
+            <p>I cleaned usage and recharge data with pandas, created features to describe customer behavior, and compared models for predicting churn. I grouped customers by usage patterns and built Power BI dashboards to explore risk across segments.</p>
+          </article>
+          <article>
+            <p class="when">2026 &nbsp; / &nbsp; Tunisia</p>
+            <h3>Software Engineering Intern</h3>
+            <p class="place">AndaluSoft Engineering</p>
+            <p>I built a workflow to convert estimates into orders, delivery notes, and invoices. I added validation to a REST API using Symfony and API Platform, then developed approval and goods receipt screens in React and TypeScript.</p>
+          </article>
+        </div>
+      </section>
+      <section class="wrap split ruled" id="education" aria-labelledby="edu-title">
+        <h2 id="edu-title">Education<span class="dot">.</span></h2>
+        <div class="timeline">
+          <article>
+            <p class="when">2024 – 2027 (expected)</p>
+            <h3>Bachelor’s in Business Intelligence</h3>
+            <p class="place">Higher Institute of Management of Bizerte (ISG Bizerte)</p>
+          </article>
+          <article>
+            <p class="when">2023 – 2024</p>
+            <h3>Mathematics Baccalaureate</h3>
+            <p class="place">Lycée El Alia, Bizerte</p>
+          </article>
+        </div>
+      </section>
+    </div>
+    <section class="wrap section split" id="skills" aria-labelledby="skills-title">
+      <div>
+        <p class="kicker">Toolkit</p>
+        <h2 id="skills-title">Skills<span class="dot">.</span></h2>
+      </div>
+      <div class="skills-list">
+        <article><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chart"/></svg><div><h3>Data & machine learning</h3><p>Python, SQL, pandas, scikit-learn, XGBoost, customer segmentation, and churn modeling</p></div></article>
+        <article><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-layers"/></svg><div><h3>Business intelligence</h3><p>Power BI, Excel, Matplotlib, dbt, KNIME, and data visualization</p></div></article>
+        <article><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-code"/></svg><div><h3>Web & mobile development</h3><p>React, TypeScript, PHP, Symfony, API Platform, Java, Spring Boot, Flutter, and React Native</p></div></article>
+        <article><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg><div><h3>Databases & tools</h3><p>PostgreSQL, SQLite, Supabase, Git, Docker, Jupyter, and AI-assisted coding</p></div></article>
+      </div>
     </section>
-
-    <section id="skills">
-        <div class="container">
-            <div class="section-title">
-                <h2>Skills & Languages</h2>
-                <p>My technical abilities and language proficiency</p>
-            </div>
-            
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3>Technical Skills</h3>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Python</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>C Programming</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 75%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>HTML/CSS</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Microsoft Office</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 80%"></div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Soft Skills</h3>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Leadership</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Teamwork</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Communication</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Problem Solving</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 85%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="languages">
-                <div class="language">
-                    <i class="fas fa-language"></i>
-                    <h4>Arabic</h4>
-                    <p>Native Language</p>
-                </div>
-                <div class="language">
-                    <i class="fas fa-language"></i>
-                    <h4>French</h4>
-                    <p>Intermediate</p>
-                </div>
-                <div class="language">
-                    <i class="fas fa-language"></i>
-                    <h4>English</h4>
-                    <p>Intermediate</p>
-                </div>
-                <div class="language">
-                    <i class="fas fa-language"></i>
-                    <h4>Italian</h4>
-                    <p>Fluent</p>
-                </div>
-            </div>
-        </div>
+    <section class="wrap section ruled" id="certificates" aria-labelledby="cert-title">
+      <p class="kicker">Learning &amp; service</p>
+      <h2 id="cert-title">Certificates &amp; recognition<span class="dot">.</span></h2>
+      <div class="certs">
+        <a href="assets/power-bi.webp" class="cert">
+          <div class="thumb"><img loading="lazy" decoding="async" src="assets/power-bi.webp" alt=""><span><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zoom"/></svg></span></div>
+          <div class="certificate">
+            <p class="when">365 Data Science</p>
+            <h3>Power BI</h3>
+            <p>16 Nov 2026</p>
+          </div>
+        </a>
+        <a href="assets/data-science.webp" class="cert">
+          <div class="thumb"><img loading="lazy" decoding="async" src="assets/data-science.webp" alt=""><span><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zoom"/></svg></span></div>
+          <div class="certificate">
+            <p class="when">365 Data Science</p>
+            <h3>Introduction to Data and Data Science</h3>
+            <p>16 Nov 2026</p>
+          </div>
+        </a>
+        <a href="assets/ieee.webp" class="cert">
+          <div class="thumb"><img loading="lazy" decoding="async" src="assets/ieee.webp" alt=""><span><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zoom"/></svg></span></div>
+          <div class="certificate">
+            <p class="when">IEEE</p>
+            <h3>Webmaster recognition</h3>
+            <p>Jan – Dec 2025</p>
+          </div>
+        </a>
+        <a href="assets/business-day.webp" class="cert">
+          <div class="thumb"><img loading="lazy" decoding="async" src="assets/business-day.webp" alt=""><span><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-zoom"/></svg></span></div>
+          <div class="certificate">
+            <p class="when">4C ISG Bizerte</p>
+            <h3>Business Day organizer</h3>
+            <p>28 Nov 2024</p>
+          </div>
+        </a>
+      </div>
     </section>
-
-    <section id="experience">
-        <div class="container">
-            <div class="section-title">
-                <h2>Experience & Activities</h2>
-                <p>My professional experiences and extracurricular activities</p>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Internship - AIESEC Egypt</h3>
-                        <span class="date">July - August 2025</span>
-                        <ul>
-                            <li>Participation in an intercultural project focused on sustainable development and leadership.</li>
-                            <li>Animation of educational workshops with young people from different nationalities.</li>
-                            <li>Development of skills in communication, project management and teamwork.</li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Hackathons & Competitions</h3>
-                        <span class="date">2021 - 2025</span>
-                        <p>Participation in competitions and hackathons:</p>
-                        <ul>
-                            <li>Green Tech Challenge</li>
-                            <li>Algo Arena - Versions 1, 2 and 3</li>
-                        </ul>
-                        <p>Improvement of analytical thinking and innovation spirit.</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Association Engagement</h3>
-                        <span class="date">Various Periods</span>
-                        <ul>
-                            <li><strong>Enactus</strong> - Social entrepreneurship project leader.</li>
-                            <li><strong>Red Cross</strong> - Humanitarian actions and community awareness.</li>
-                            <li><strong>Club Jeunes Sciences</strong> - Promotion of scientific culture.</li>
-                            <li><strong>IEEE</strong> - Webmaster and active member.</li>
-                            <li><strong>ADCK</strong> - Cultural activities.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="wrap section split ruled" id="volunteering" aria-labelledby="community-title">
+      <div>
+        <p class="kicker">Community</p>
+        <h2 id="community-title">Volunteering<span class="dot">.</span></h2>
+      </div>
+      <div class="community">
+        <article>
+          <h3>Global Volunteer · AIESEC Egypt</h3>
+          <p>In July and August 2025, I led workshops on sustainable development for young people from different countries.</p>
+        </article>
+        <article>
+          <h3>IEEE Industry Applications Society</h3>
+          <p>I served as the student chapter’s webmaster throughout 2025.</p>
+        </article>
+        <article>
+          <h3>4C ISG Bizerte</h3>
+          <p>I helped organize our first Business Day on November 28, 2024, exploring how AI is changing career paths.</p>
+        </article>
+        <article>
+          <h3>Enactus Tunisia &amp; ADCK</h3>
+          <p>I led a social entrepreneurship project with Enactus Tunisia and served as president of ADCK.</p>
+        </article>
+        <details class="more">
+          <summary>Other activities &amp; competitions</summary>
+          <p>I also volunteered with the Red Cross and took part in the Young Scientists Club. Between 2021 and 2025, I participated in the Green Tech Challenge and the first three editions of AlgoArena.</p>
+        </details>
+      </div>
     </section>
-
-    <section id="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>Contact Me</h2>
-                <p>Feel free to reach out for opportunities or collaborations</p>
-            </div>
-            
-            <div class="contact-container">
-                <div class="contact-info">
-                    <h3>Get in Touch</h3>
-                    <p>I'm always open to discussing new opportunities, interesting projects, or potential collaborations.</p>
-                    
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+216 42139558</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>mdridi829@gmail.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Address</h4>
-                                <p>Khetmine, El Alia 7081</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                
-                </div>
-                
-                <div class="contact-info">
-                    <h3>Send a Message</h3>
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn">Send Message</button>
-                    </form>
-                </div>
-            </div>
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap section">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title">Let’s talk<span class="dot">.</span></h2>
+        <p>Have a project in mind or an opportunity in data or development?</p>
+        <a class="email" href="mailto:mdridi829@gmail.com">mdridi829@gmail.com <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a>
+        <div class="contact-links">
+          <div class="social"><a href="https://github.com/midooos" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>GitHub</a><a href="https://www.linkedin.com/in/mohamed-dridi-a9a02b323/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-linkedin"/></svg>LinkedIn</a><a href="https://www.facebook.com/dmed12" target="_blank" rel="noopener noreferrer">Facebook <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-upRight"/></svg></a></div>
+          <a class="button cv" href="assets/Mohamed-Dridi-CV.pdf" download><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-download"/></svg>Download CV</a>
         </div>
+      </div>
     </section>
-
-    <footer>
-        <div class="container">
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/mohamed-dridi-a9a02b323/"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/midooos/"><i class="fab fa-github"></i></a>
-                <a href="https://www.facebook.com/dmed12"><i class="fab fa-facebook-f"></i></a>
-            </div>
-            
-            <p class="copyright">© 2025 DRIDI MOHAMED</p>
-        </div>
-    </footer>
-
-    <a href="#home" class="back-to-top" id="backToTop">
-        <i class="fas fa-chevron-up"></i>
-    </a>
-
+  </main>
+  <footer>
+    <div class="wrap foot"><span>© 2026 Mohamed Dridi</span><a href="#home">Back to top <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-up"/></svg></a></div>
+  </footer>
+  <dialog aria-labelledby="detail-title" id="preview">
+    <form method="dialog"><button class="close" aria-label="Close preview" autofocus><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"/></svg></button></form>
+    <div class="detail-body"></div>
+  </dialog>
 </body>
 </html>
